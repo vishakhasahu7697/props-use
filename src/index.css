@@ -1,0 +1,4 @@
+@import "tailwindcss";
+#rightbox::-webkit-scrollbar{
+display: none;
+}
